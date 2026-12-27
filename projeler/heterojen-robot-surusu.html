@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Heterojen Robot Sürüsü — Esma Nisa Orta</title>
+<meta content="Radyasyon alanı taraması için geliştirilen heterojen robot sürüsü projesi: Pixie/P1X1 UGV 200 m²'lik kapalı alanda otonom haritalama ve navigasyon gerçekleştirdi; F450 UAV'ın kaldırma ve telemetri sistemleri ayrıca doğrulandı." name="description"/>
+<meta content="#0c1626" name="theme-color"/>
+<link href="../assets/favicon.svg?v=4" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=5" rel="stylesheet"/>
+<script>document.documentElement.classList.remove("no-js");document.documentElement.classList.add("js");</script>
+<script defer="" src="../assets/js/main.js?v=5"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<div aria-hidden="true" class="page-veil"></div>
+<header class="site-header">
+<div class="container nav-wrap">
+<a aria-label="Esma Nisa Orta — ana sayfa" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">ENO</span>
+<span class="brand-name">Esma Nisa Orta</span>
+</a>
+<button aria-controls="siteNav" aria-expanded="false" aria-label="Menüyü aç" class="nav-toggle" type="button">
+<span></span>
+<span></span>
+</button>
+<nav aria-label="Ana menü" class="site-nav" id="siteNav">
+<ul>
+<li><a href="../index.html">Ana Sayfa</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a aria-current="page" href="../projeler.html">Projeler</a></li>
+<li><a href="../deneyim.html">Deneyim &amp; Eğitim</a></li>
+<li><a href="../iletisim.html">İletişim</a></li>
+<li class="nav-lang"><details class="lang-switch"><summary aria-label="Dil seç"><span class="lang-code">TR</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="lang-menu"><li><a aria-current="true" href="heterojen-robot-surusu.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="../en/projeler/heterojen-robot-surusu.html" hreflang="en" lang="en">English</a></li></ul></details></li><li class="nav-sound" hidden="">
+<button aria-label="Tıklama seslerini kapat" aria-pressed="true" class="sound-toggle" data-sound="toggle" title="Tıklama seslerini kapat" type="button">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18">
+<path d="M11 5 6.5 9H3v6h3.5L11 19V5Z"></path>
+<path class="sound-wave" d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+<path class="sound-wave" d="M18.5 6a8.5 8.5 0 0 1 0 12"></path>
+<path class="sound-slash" d="M4 4l16 16"></path>
+</svg>
+<span class="sound-label">Ses</span>
+</button>
+</li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<article>
+<header class="project-hero">
+<div class="container">
+<a class="back-link" href="../projeler.html">Projeler listesine dön</a>
+<div class="project-hero-meta">
+<span class="pill">Robotik</span>
+<span>Ocak – Haziran 2026</span>
+</div>
+<h1>Alan taraması için heterojen robot sürüsü</h1>
+<p class="project-lead">Radyasyon alanı taraması için geliştirilen bu bitirme projesinde Pixie, 200 m²'lik kapalı alanda otonom haritalama ve navigasyon gerçekleştirdi. F450'nin kaldırma sistemi laboratuvar düzeneğinde, telemetri sistemi ise ayrıca doğrulandı.</p>
+<div class="hero-media-grid portrait">
+<figure>
+<img alt="Pixie yer aracının önden görünümü" height="1400" src="../assets/img/robot-01.webp" width="1051"/>
+<figcaption>Pixie/P1X1 UGV: Raspberry Pi 5, Arduino Due ve RPLIDAR C1 tabanlı enkodersiz yer aracı.</figcaption>
+</figure>
+<figure>
+<img alt="F450 dört pervaneli dronun açılı görünümü" height="1400" src="../assets/img/robot-04.webp" width="1082"/>
+<figcaption>F450 UAV: ESP32-WROOM-32U uçuş kontrolcüsü ve Raspberry Pi 4 yardımcı bilgisayar.</figcaption>
+</figure>
+</div>
+</div>
+</header>
+<div class="container project-layout">
+<div class="project-content">
+<section aria-labelledby="problem-title" data-reveal="">
+<h2 id="problem-title">Problem ve hedef</h2>
+<p>Manuel radyolojik keşif, tehlikeli veya kirlenmiş kapalı ortamlarda insan sağlığı için ciddi risk taşır. Tek robotlu sistemler ise uçuş süresi, alan kapsama ve algılama hassasiyeti açısından önemli sınırlamalarla karşılaşır. Projenin hedefi, düşük maliyetli ve modüler bir heterojen robot sürüsünü — bir insansız hava aracı (UAV) ve bir insansız kara aracı (UGV) — 200 m²'lik bir test alanında otonom keşif ve radyasyon alanı haritalaması için tasarlamak, kontrol etmek ve deneysel olarak doğrulamaktı.</p>
+</section>
+<section aria-labelledby="role-title" data-reveal="">
+<h2 id="role-title">Benim rolüm</h2>
+<p>Projeyi proje ortağı Halenur Yavilioğlu ile birlikte geliştirdim. Katkılarım yüksek seviye Python yazılımı, ROS navigasyon yığınları, Linux çekirdek kurulumu, Docker dağıtımı, heterojen UAV–UGV sistem entegrasyonu ve güç yönetimi üzerine odaklandı.</p>
+<ul>
+<li><strong>Otonomi düğümü:</strong> Gerçek zamanlı hedef takibi, engel yanıtı ve <code>/cmd_vel</code> hız komutlarını yöneten <code>pixie_autonomy.py</code> dosyasını sıfırdan yazdım.</li>
+<li><strong>Dağıtık iletişim hattı:</strong> Hava platformunun (UAV yardımcı bilgisayarı) LiDAR ve çevresel haritalama konularını UGV ile paylaşmasını sağlayan ROS iletişim hattını tasarladım; iki platform Dinamik İlgi Bölgeleri (ROI) görevlerinde ortak çalıştı.</li>
+<li><strong>Yazılımsal açısal PI kontrolcü:</strong> Enkodersiz tasarımın yol açtığı yönelim kaymasını ortadan kaldırmak için Kp = 0.6, Ki = 0.02 değerleriyle çalışan kontrolcüyü Python ile tasarladım, kodladım ve deneysel olarak ayarladım.</li>
+<li><strong>Yönelim hesabı:</strong> Kuaterniyon (x, y, z, w) yönelim matrislerini Euler açılarına çevirip aracın mutlak Yaw (θ) başlığını çıkaran Python betikleri yazdım; <code>tf.TransformListener</code> ile canlı <code>map → base_footprint</code> zincirinden gerçek zamanlı dönüşümler sorguladım.</li>
+<li><strong>Engel kaçınma koridoru:</strong> Canlı <code>/scan</code> LiDAR akışını işleyerek aracın önünde 16°'lik sanal güvenlik koridoru kurdum; engel 10 cm eşiğine girdiğinde otonom durma ve başlık yeniden hesaplama tetikleniyor.</li>
+<li><strong>Konteynerleştirme:</strong> Python kod tabanını ve ROS Noetic çalışma alanını <code>robot_final</code> Docker imajına taşıdım; <code>--privileged</code>, <code>-v /dev:/dev</code> ve sıfır gecikmeli <code>--network host</code> bayraklarıyla donanıma bağlandı.</li>
+<li><strong>Kalıcı cihaz bağlantıları:</strong> Özel Linux UDEV kurallarıyla (<code>/etc/udev/rules.d/</code>) donanım portlarını kalıcı <code>/dev/rplidar</code> ve <code>/dev/arduino_due</code> sembolik bağlantılarına sabitledim; yeniden başlatmalarda USB port kaymalarını kalıcı olarak çözdüm.</li>
+<li><strong>Güç yönetimi:</strong> Raspberry Pi 5'in 5A Power Delivery kısıtının motor kalkışında RPLIDAR C1'i kapatmasına yol açan sorunu, güç hatlarını yüksek verimli buck konvertörlerle yeniden tasarlayarak çözdüm.</li>
+<li><strong>Tek komutla dağıtım:</strong> SSH bağlantıları, Docker konteynerleri, SLAM/AMCL düğümleri ve uzak RViz görüntülemeyi eşzamanlı başlatan Terminator tabanlı <code>pixie.sh</code> otomasyon betiğini geliştirdim.</li>
+<li><strong>Kablosuz telemetri yedeği:</strong> Bluetooth modülünü gerilim bölücü devre üzerinden bağlayarak ve <code>bluetooth_mapping.py</code> düğümünü yazarak <code>/pose_stamped</code> ve <code>/scan</code> verisini ana ROS ağı dışında yayınladım.</li>
+</ul>
+</section>
+<section aria-labelledby="arch-title" data-reveal="">
+<h2 id="arch-title">Sistem mimarisi</h2>
+<p>Heterojen sürü stratejisinde UAV, hızını ve havadaki hareketliliğini kullanarak ortamı hızlıca tarar, ilk harita çerçevesini çıkarır ve sensör dağılımına göre Dinamik İlgi Bölgeleri (ROI) belirler. UGV (Pixie) bu ROI bölgelerine enerji açısından verimli rotalarla giderek yüksek doğruluklu nokta ölçümlerini alır. Sistem, Wi-Fi üzerinde yayıncı-abone modeliyle çalışan eşler arası bir ROS Noetic ağı üzerinde çalışır; bu da tek nokta arızasını ortadan kaldırır.</p>
+<div class="spec-grid">
+<div class="spec">
+<h3>UGV platformu — Pixie / P1-X1</h3>
+<p>Raspberry Pi 5 + 32 bit ARM Cortex-M3 Arduino Due; 3B baskı 3 katmanlı şasi; enkodersiz MG996R servo motorlar; 360° RPLIDAR C1 ve GY-85 IMU; 3S LiPo pil ve 5.25 V için XL4016 buck konvertör.</p>
+</div>
+<div class="spec">
+<h3>UAV platformu — F450</h3>
+<p>Uçuş sabitleme için ESP32-WROOM-32U, üst seviye ROS düğümleri için Raspberry Pi 4; dört A2212 1000KV fırçasız motor, 1045 pervane ve SimonK 30A ESC; BMX160 + BMP388 modülü; hava LiDAR'ı; çift 5V/3A UBEC.</p>
+</div>
+<div class="spec">
+<h3>Dağıtık ROS ağı</h3>
+<p>Yayıncı-abone modeliyle çalışan eşler arası topoloji; ağır RViz görüntüleme ve ana düğüm işlemleri çoklu cihaz yapılandırmalarına dağıtılarak gömülü hesaplama kaynakları rahatlatıldı.</p>
+</div>
+<div class="spec">
+<h3>Konumlandırma</h3>
+<p>Tekerlek odometrisi yerine LiDAR üzerinde Gauss-Newton tarama eşleme kullanan Hector SLAM; enkodersiz hareket için yazılımsal hız rampası (STEP = 0.05).</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="software-title" data-reveal="">
+<h2 id="software-title">Yazılım ve otonomi</h2>
+<p>UGV yazılım yığını ROS Noetic ortamı, sürücüler ve Python otonomi düğümleriyle Docker imajı içinde çalışıyor. Düşük seviyeli firmware Arduino Due üzerinde; yüksek seviyeli algılama ve SLAM Raspberry Pi 5 üzerinde yürüyor.</p>
+<ul>
+<li><strong>Hector SLAM ve tarama eşleme:</strong> Enkodersiz tasarım nedeniyle konumlandırma, LiDAR verisi üzerinde Gauss-Newton tarama eşleme kullanan Hector SLAM'e dayanıyor.</li>
+<li><strong>Yazılımsal açısal PI kontrolcü:</strong> Kp = 0.6, Ki = 0.02 değerleriyle kalıcı yönelim hatalarını gideren kontrolcü.</li>
+<li><strong>Engel kaçınma koridoru:</strong> 16° görüş açılı sanal koridor; 10 cm altındaki engellerde durup başlığı yeniden hesaplıyor.</li>
+<li><strong>Otomasyon:</strong> <code>pixie.sh</code>, ROS Master düğümlerini, seri köprüleri, SLAM eşleyicileri ve otonomi mantığını eşzamanlı başlatıyor.</li>
+<li><strong>UAV yazılımı:</strong> ESP32 üzerinde ivmeölçer ve jiroskop verisini birleştiren tamamlayıcı filtre ve motor karıştırma için P geri besleme döngüsü; web tabanlı yer kontrol istasyonu (Wi-Fi erişim noktası, ARM/DISARM, gaz ayarı ve gerçek zamanlı telemetri).</li>
+</ul>
+</section>
+<section aria-labelledby="testing-title" data-reveal="">
+<h2 id="testing-title">Test süreci ve çözülen sorunlar</h2>
+<ul>
+<li><strong>Seri haberleşme ve tampon:</strong> Arduino Due'nun yerel USB portu <code>#define USE_USBCON</code> ile etkinleştirildi; 512/1024 bayt tampon sınırıyla rosserial kilitlenmeleri (Loss of sync) giderildi.</li>
+<li><strong>Yazılımsal hız rampası:</strong> Donanımsal enkoder olmadığı için tekerlek kayması ve harita bozulmasını önleyen STEP = 0.05 rampası Arduino Due firmware'inde geliştirildi.</li>
+<li><strong>İkincil telemetri (Bluetooth):</strong> Gerilim bölücü devre üzerinden bağlanan Bluetooth modülü ve <code>bluetooth_mapping.py</code> düğümüyle poz ve tarama verisi ana ROS ağı dışında iletildi.</li>
+<li><strong>UAV mekanik test düzeneği:</strong> Özel laboratuvar test standında itki ve kaldırma doğrulaması yapıldı; %60 gazda kararlı kaldırma ve düzeltici tork üretimi doğrulandı.</li>
+</ul>
+</section>
+<section aria-labelledby="results-title" data-reveal="">
+<h2 id="results-title">Sonuçlar</h2>
+<ul>
+<li>Pixie UGV, 200 m²'lik kapalı test alanında enkoder kullanmadan sıfır kaymalı Hector SLAM haritalama ve hedefe yönelik otonom navigasyon gerçekleştirdi.</li>
+<li>Bluetooth üzerinden gelen sensör verileri RViz'e 3B derecelendirilmiş renkli küreler (yeşil, sarı, kırmızı) olarak gerçek zamanlı işlendi.</li>
+<li>Donanım enkoder bağımlılığı, gerilim düşmeleri, USB port kaymaları ve seri tampon taşmaları kalıcı olarak ortadan kaldırıldı.</li>
+<li>UAV platformu donanım, ESC kalibrasyonu, sensör füzyonu, web telemetrisi ve mekanik kaldırma testi seviyelerinde tamamen doğrulandı.</li>
+<li>Çok düğümlü ağ dağıtımı tek bir çalıştırma komutuna ve konteynerleştirilmiş Docker mimarisine indirildi.</li>
+</ul>
+</section>
+</div>
+<aside aria-label="Proje bilgileri" class="info-card" data-reveal="">
+<h2>Proje bilgileri</h2>
+<dl>
+<div>
+<dt>Dönem</dt>
+<dd>Ocak – Haziran 2026</dd>
+</div>
+<div>
+<dt>Rolüm</dt>
+<dd>Yüksek seviye Python yazılımı, ROS navigasyon yığınları, Docker ve Linux kurulumu, UAV–UGV entegrasyonu, güç yönetimi</dd>
+</div>
+<div>
+<dt>Ekip</dt>
+<dd>Esma Nisa Orta, Halenur Yavilioğlu</dd>
+</div>
+<div>
+<dt>Danışman</dt>
+<dd>Dr. Oktay Doğangün</dd>
+</div>
+</dl>
+<ul class="tags">
+<li>ROS Noetic</li>
+<li>Python</li>
+<li>Hector SLAM</li>
+<li>AMCL</li>
+<li>Docker</li>
+<li>Arduino Due</li>
+<li>RPLIDAR C1</li>
+<li>Git / GitHub</li>
+</ul>
+<a class="back-link" href="../projeler.html">Projeler listesine dön</a>
+</aside>
+</div>
+<section aria-labelledby="gallery-title" class="gallery-section">
+<div class="container">
+<div class="section-head" data-reveal="">
+<div>
+<p class="section-label">Görseller</p>
+<h2 id="gallery-title">Proje galerisi</h2>
+</div>
+</div>
+<div class="gallery-grid" data-reveal-group="">
+<button class="gallery-item contain" data-caption="Pixie/P1X1 UGV — enkodersiz yer aracı" data-full="../assets/img/robot-01.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Pixie yer aracının önden görünümü" loading="lazy" src="../assets/img/robot-01.webp"/>
+</button>
+<button class="gallery-item" data-caption="RViz üzerinde SLAM haritası ve telemetri işaretleri" data-full="../assets/img/robot-02.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="RViz üzerinde SLAM haritası ve renkli telemetri küreleri" loading="lazy" src="../assets/img/robot-02.webp"/>
+</button>
+<button class="gallery-item" data-caption="Pixie yer aracı ve F450 dron test masasında" data-full="../assets/img/robot-03.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Pixie yer aracı ve F450 dronun test masasındaki görünümü" loading="lazy" src="../assets/img/robot-03.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="F450 dört pervaneli UAV" data-full="../assets/img/robot-04.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="F450 dört pervaneli dronun açılı görünümü" loading="lazy" src="../assets/img/robot-04.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="UAV güç dağıtımı ve donanım blok şeması" data-full="../assets/img/robot-05.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="UAV güç dağıtımı ve donanım blok şeması" loading="lazy" src="../assets/img/robot-05.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="TurtleBot3 ve P1-X1 platform karşılaştırma tablosu" data-full="../assets/img/robot-06.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="TurtleBot3 ve P1-X1 platform karşılaştırma tablosu" loading="lazy" src="../assets/img/robot-06.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="Dağıtık ROS ağı topolojisi" data-full="../assets/img/robot-07.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Dağıtık ROS ağı topolojisini gösteren şema" loading="lazy" src="../assets/img/robot-07.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="UGV yazılım mimarisi" data-full="../assets/img/robot-08.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="UGV yazılım mimarisini gösteren şema" loading="lazy" src="../assets/img/robot-08.webp"/>
+</button>
+</div>
+<div class="video-wrap" data-reveal="">
+<video controls="" height="720" playsinline="" poster="../assets/img/robot-video-poster.webp" preload="metadata" width="404">
+<source src="../assets/video/robot-surusu.mp4" type="video/mp4"/>
+              Tarayıcınız videoyu oynatamıyor.
+            </video>
+<div class="video-note">
+<h3>Hareket testi kaydı</h3>
+<p>Pixie UGV'nin test ortamındaki hareketinin kısa kaydı.</p>
+</div>
+</div>
+</div>
+</section>
+<nav aria-label="Diğer projeler" class="next-projects">
+<div class="container">
+<p class="section-label">Diğer projeler</p>
+<div class="next-links">
+<a class="next-link" href="dixlearning.html">Dixlearning</a>
+<a class="next-link" href="dungeon-debt.html">Dungeon Debt</a>
+<a class="next-link" href="../projeler.html">Tüm projeler</a>
+</div>
+</div>
+</nav>
+</article>
+</main>
+<footer class="site-footer">
+<div class="container footer-wrap">
+<p class="footer-note">© 2026 Esma Nisa Orta · Elektrik ve Elektronik Mühendisliği</p>
+<ul class="footer-nav">
+<li><a href="../index.html">Ana Sayfa</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../projeler.html">Projeler</a></li>
+<li><a href="../deneyim.html">Deneyim &amp; Eğitim</a></li>
+<li><a href="../iletisim.html">İletişim</a></li>
+<li><a href="https://www.linkedin.com/in/esma-nisa-orta/" rel="noopener" target="_blank">LinkedIn</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>
