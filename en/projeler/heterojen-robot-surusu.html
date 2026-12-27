@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Heterogeneous Robot Swarm — Esma Nisa Orta</title>
+<meta content="Heterogeneous robot swarm project developed for radiation field scanning: Pixie/P1X1 UGV performed autonomous mapping and navigation in a 200 m² closed area; the F450 UAV's lift and telemetry systems were also validated." name="description"/>
+<meta content="#0c1626" name="theme-color"/>
+<link href="../../assets/favicon.svg?v=4" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../../assets/css/style.css?v=5" rel="stylesheet"/>
+<script>document.documentElement.classList.remove("no-js");document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/js/main.js?v=5"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div aria-hidden="true" class="page-veil"></div>
+<header class="site-header">
+<div class="container nav-wrap">
+<a aria-label="Esma Nisa Orta — home page" class="brand" href="../index.html">
+<span aria-hidden="true" class="brand-mark">ENO</span>
+<span class="brand-name">Esma Nisa Orta</span>
+</a>
+<button aria-controls="siteNav" aria-expanded="false" aria-label="open menu" class="nav-toggle" type="button">
+<span></span>
+<span></span>
+</button>
+<nav aria-label="main menu" class="site-nav" id="siteNav">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../hakkimda.html">About</a></li>
+<li><a aria-current="page" href="../projeler.html">Projects</a></li>
+<li><a href="../deneyim.html">Experience &amp; Education</a></li>
+<li><a href="../iletisim.html">Contact</a></li>
+<li class="nav-lang"><details class="lang-switch"><summary aria-label="Choose language"><span class="lang-code">EN</span><svg aria-hidden="true" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14"><path d="m6 9 6 6 6-6"></path></svg></summary><ul class="lang-menu"><li><a href="../../projeler/heterojen-robot-surusu.html" hreflang="tr" lang="tr">Türkçe</a></li><li><a aria-current="true" href="heterojen-robot-surusu.html" hreflang="en" lang="en">English</a></li></ul></details></li><li class="nav-sound" hidden=""><button aria-label="Turn off clicking sounds" aria-pressed="true" class="sound-toggle" data-sound="toggle" title="Turn off clicking sounds" type="button">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18">
+<path d="M11 5 6.5 9H3v6h3.5L11 19V5Z"></path>
+<path class="sound-wave" d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+<path class="sound-wave" d="M18.5 6a8.5 8.5 0 0 1 0 12"></path>
+<path class="sound-slash" d="M4 4l16 16"></path>
+</svg>
+<span class="sound-label">Sound</span>
+</button></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<article>
+<header class="project-hero">
+<div class="container">
+<a class="back-link" href="../projeler.html">Return to projects list</a>
+<div class="project-hero-meta">
+<span class="pill">Robotics</span>
+<span>January – June 2026</span>
+</div>
+<h1>Heterogeneous robot swarm for area scanning</h1>
+<p class="project-lead">In this graduation project developed for radiation field scanning, Pixie performed autonomous mapping and navigation in a 200 m² closed area. The F450's lift system was validated in the laboratory setup, and the telemetry system was validated separately.</p>
+<div class="hero-media-grid portrait">
+<figure>
+<img alt="Front view of the Pixie lander" height="1400" src="../../assets/img/robot-01.webp" width="1051"/>
+<figcaption>Pixie/P1X1 UGV: Encoderless ground vehicle based on Raspberry Pi 5, Arduino Due and RPLIDAR C1.</figcaption>
+</figure>
+<figure>
+<img alt="Angle view of F450 quadcopter drone" height="1400" src="../../assets/img/robot-04.webp" width="1082"/>
+<figcaption>F450 UAV: ​​ESP32-WROOM-32U flight controller and Raspberry Pi 4 companion computer.</figcaption>
+</figure>
+</div>
+</div>
+</header>
+<div class="container project-layout">
+<div class="project-content">
+<section aria-labelledby="problem-title" data-reveal="">
+<h2 id="problem-title">Problem and goal</h2>
+<p>Manual radiological exploration poses serious risks to human health in hazardous or contaminated indoor environments. Single-robot systems, on the other hand, face significant limitations in terms of flight time, area coverage and detection sensitivity. The goal of the project was to design, control and experimentally validate a low-cost and modular swarm of heterogeneous robots—one unmanned aerial vehicle (UAV) and one unmanned ground vehicle (UGV)—for autonomous reconnaissance and radiation field mapping on a 200 m² testbed.</p>
+</section>
+<section aria-labelledby="role-title" data-reveal="">
+<h2 id="role-title">My role</h2>
+<p>I developed the project together with project partner Halenur Yavilioğlu. My contributions focused on high-level Python software, ROS navigation stacks, Linux kernel installation, Docker deployment, heterogeneous UAV–UGV system integration, and power management.</p>
+<ul>
+<li><strong>Autonomy node:</strong> I wrote the <code>pixie_autonomy.py</code> file from scratch, which manages real-time target tracking, obstacle response, and <code>/cmd_vel</code> speed commands.</li>
+<li><strong>Distributed pipeline:</strong> I designed the ROS pipeline that allows the aerial platform (UAV auxiliary computer) to share LiDAR and environmental mapping topics with the UGV; The two platforms collaborated on Dynamic Regions of Interest (ROI) tasks.</li>
+<li><strong>Software angular PI controller:</strong> To eliminate the steady-state orientation drift caused by the encoder-free design, I designed, coded and experimentally adjusted the controller, which works with Kp = 0.6, Ki = 0.02, with Python.</li>
+<li><strong>Orientation calculation:</strong> I wrote Python scripts that convert quaternion (x, y, z, w) orientation matrices into Euler angles and output the absolute Yaw (θ) heading of the vehicle; I queried real-time transformations from the live <code>map → base_footprint</code> chain with <code>tf.TransformListener</code>.</li>
+<li><strong>Obstacle avoidance corridor:</strong> I created a 16° virtual safety corridor in front of the vehicle by processing the live <code>/scan</code> LiDAR stream; When an obstacle enters the 10 cm threshold, the robot stops autonomously and recalculates its heading.</li>
+<li><strong>Containerization:</strong> I moved the Python codebase and ROS Noetic workspace to the <code>robot_final</code> Docker image; Built for hardware access with <code>--privileged</code>, <code>-v /dev:/dev</code>, and zero-latency <code>--network host</code> flags.</li>
+<li><strong>Persistent device connections:</strong> I pinned the hardware ports to permanent <code>/dev/rplidar</code> and <code>/dev/arduino_due</code> symbolic links with custom Linux UDEV rules (<code>/etc/udev/rules.d/</code>); I permanently resolved USB port shifts across reboots.</li>
+<li><strong>Power management:</strong> I resolved the issue where the 5A Power Delivery constraint of the Raspberry Pi 5 caused the RPLIDAR C1 to shut down during motor spin-up by redesigning the power lines with high efficiency buck converters.</li>
+<li><strong>Single-command deployment:</strong> I developed Terminator-based <code>pixie.sh</code> automation script that launches SSH connections, Docker containers, SLAM/AMCL nodes, and remote RViz rendering simultaneously.</li>
+<li><strong>Wireless telemetry backup:</strong> I published <code>/pose_stamped</code> and <code>/scan</code> data outside the main ROS network by connecting the Bluetooth module via a voltage divider circuit and writing the <code>bluetooth_mapping.py</code> node.</li>
+</ul>
+</section>
+<section aria-labelledby="arch-title" data-reveal="">
+<h2 id="arch-title">System architecture</h2>
+<p>In the heterogeneous swarm strategy, the UAV uses its speed and airborne mobility to quickly scan the environment, extract the initial map frame, and determine Dynamic Regions of Interest (ROI) based on sensor distribution. UGV (Pixie) takes high-accuracy point measurements by traveling to these ROI regions via energy-efficient routes. The system operates on a peer-to-peer ROS Noetic network that works with a publisher-subscriber model over Wi-Fi; This eliminates single point failure.</p>
+<div class="spec-grid">
+<div class="spec">
+<h3>UGV platform — Pixie / P1-X1</h3>
+<p>Raspberry Pi 5 + 32 bit ARM Cortex-M3 Arduino Due; 3D printed 3-layer chassis; MG996R servo motors without encoder; 360° RPLIDAR C1 and GY-85 IMU; XL4016 buck converter for 3S LiPo battery and 5.25 V.</p>
+</div>
+<div class="spec">
+<h3>UAV platform — F450</h3>
+<p>ESP32-WROOM-32U for flight stabilization, Raspberry Pi 4 for high-end ROS nodes; four A2212 1000KV brushless motors, 1045 propellers and SimonK 30A ESC; BMX160 + BMP388 module; aerial LiDAR; dual 5V/3A UBEC.</p>
+</div>
+<div class="spec">
+<h3>Distributed ROS network</h3>
+<p>Peer-to-peer topology using the publisher-subscriber model; heavy RViz rendering and master-node processing are distributed across multiple devices to ease onboard compute resources.</p>
+</div>
+<div class="spec">
+<h3>Positioning</h3>
+<p>Hector SLAM, which uses Gauss-Newton scan mapping on LiDAR instead of wheel odometry; Software speed ramp for movement without encoder (STEP = 0.05).</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="software-title" data-reveal="">
+<h2 id="software-title">Software and autonomy</h2>
+<p>The UGV software stack runs in a Docker image with the ROS Noetic environment, drivers, and Python autonomy nodes. Low level firmware on Arduino Due; high level sensing and SLAM runs on Raspberry Pi 5.</p>
+<ul>
+<li><strong>Hector SLAM and scan mapping:</strong> Due to the encoder-less design, positioning is based on Hector SLAM using Gauss-Newton scan mapping on LiDAR data.</li>
+<li><strong>Software angular PI controller:</strong> Eliminates steady-state orientation errors with Kp = 0.6, Ki = 0.02.</li>
+<li><strong>Obstacle avoidance corridor:</strong> Virtual 16° corridor; stops and recalculates heading for obstacles within 10 cm.</li>
+<li><strong>Automation:</strong> <code>pixie.sh</code> launches ROS Master nodes, serial bridges, SLAM mappers and autonomy logic simultaneously.</li>
+<li><strong>UAV software:</strong> Complementary filter combining accelerometer and gyroscope data on ESP32 and P feedback loop for motor mixing; web-based ground control station (Wi-Fi hotspot, ARM/DISARM, throttle tuning and real-time telemetry).</li>
+</ul>
+</section>
+<section aria-labelledby="testing-title" data-reveal="">
+<h2 id="testing-title">Testing process and resolved issues</h2>
+<ul>
+<li><strong>Serial communication and buffering:</strong> Arduino Due's native USB port enabled with <code>#define USE_USBCON</code>; Fixed rosserial deadlocks (Loss of sync) with 512/1024 byte buffer limit.</li>
+<li><strong>Software speed ramp:</strong> Since there is no hardware encoder, the STEP = 0.05 ramp, which prevents wheel slippage and map distortion, was developed in the Arduino Due firmware.</li>
+<li><strong>Secondary telemetry (Bluetooth):</strong> With the Bluetooth module and the <code>bluetooth_mapping.py</code> node connected via a voltage divider circuit, pose and scan data were transmitted outside the main ROS network.</li>
+<li><strong>UAV mechanical test rig:</strong> Thrust and lift verification performed on dedicated laboratory test stand; Stable lift and corrective torque production at 60% throttle was confirmed.</li>
+</ul>
+</section>
+<section aria-labelledby="results-title" data-reveal="">
+<h2 id="results-title">Results</h2>
+<ul>
+<li>Pixie UGV performed zero-drift Hector SLAM mapping and target-directed autonomous navigation without using an encoder in a 200 m² closed test area.</li>
+<li>Sensor data arriving via Bluetooth was mapped in real time onto the RViz SLAM grid as 3D graded colored spheres (green, yellow, red).</li>
+<li>Hardware encoder dependency, voltage drops, USB port drift and serial buffer overflows have been permanently eliminated.</li>
+<li>The UAV platform has been fully validated at the hardware, ESC calibration, sensor fusion, web telemetry and mechanical lift testing levels.</li>
+<li>Multi-node network deployment is reduced to a single run command and containerized Docker architecture.</li>
+</ul>
+</section>
+</div>
+<aside aria-label="Project information" class="info-card" data-reveal="">
+<h2>Project information</h2>
+<dl>
+<div>
+<dt>Period</dt>
+<dd>January – June 2026</dd>
+</div>
+<div>
+<dt>My role</dt>
+<dd>High-level Python software, ROS navigation stacks, Docker and Linux setup, UAV–UGV integration, power management</dd>
+</div>
+<div>
+<dt>Team</dt>
+<dd>Esma Nisa Orta, Halenur Yavilioğlu</dd>
+</div>
+<div>
+<dt>Advisor</dt>
+<dd>Dr. Oktay Doğangün</dd>
+</div>
+</dl>
+<ul class="tags">
+<li>ROS Noetic</li>
+<li>Python</li>
+<li>Hector SLAM</li>
+<li>AMCL</li>
+<li>Docker</li>
+<li>Arduino Due</li>
+<li>RPLIDAR C1</li>
+<li>Git/GitHub</li>
+</ul>
+<a class="back-link" href="../projeler.html">Return to projects list</a>
+</aside>
+</div>
+<section aria-labelledby="gallery-title" class="gallery-section">
+<div class="container">
+<div class="section-head" data-reveal="">
+<div>
+<p class="section-label">Images</p>
+<h2 id="gallery-title">Project gallery</h2>
+</div>
+</div>
+<div class="gallery-grid" data-reveal-group="">
+<button class="gallery-item contain" data-caption="Pixie/P1X1 UGV — ground vehicle without encoder" data-full="../../assets/img/robot-01.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Front view of the Pixie lander" loading="lazy" src="../../assets/img/robot-01.webp"/>
+</button>
+<button class="gallery-item" data-caption="SLAM map and telemetry beacons on RViz" data-full="../../assets/img/robot-02.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="SLAM map and colored telemetry spheres on RViz" loading="lazy" src="../../assets/img/robot-02.webp"/>
+</button>
+<button class="gallery-item" data-caption="Pixie ground vehicle and F450 drone on the test bench" data-full="../../assets/img/robot-03.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="View of the Pixie ground vehicle and the F450 drone on the test bench" loading="lazy" src="../../assets/img/robot-03.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="F450 quadcopter UAV" data-full="../../assets/img/robot-04.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Angle view of F450 quadcopter drone" loading="lazy" src="../../assets/img/robot-04.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="UAV power distribution and hardware block diagram" data-full="../../assets/img/robot-05.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="UAV power distribution and hardware block diagram" loading="lazy" src="../../assets/img/robot-05.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="TurtleBot3 and P1-X1 platform comparison chart" data-full="../../assets/img/robot-06.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="TurtleBot3 and P1-X1 platform comparison chart" loading="lazy" src="../../assets/img/robot-06.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="Distributed ROS network topology" data-full="../../assets/img/robot-07.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Diagram showing distributed ROS network topology" loading="lazy" src="../../assets/img/robot-07.webp"/>
+</button>
+<button class="gallery-item contain" data-caption="UGV software architecture" data-full="../../assets/img/robot-08.webp" data-lightbox="" data-reveal="" type="button">
+<img alt="Diagram showing UGV software architecture" loading="lazy" src="../../assets/img/robot-08.webp"/>
+</button>
+</div>
+<div class="video-wrap" data-reveal="">
+<video controls="" height="720" playsinline="" poster="../../assets/img/robot-video-poster.webp" preload="metadata" width="404">
+<source src="../../assets/video/robot-surusu.mp4" type="video/mp4"/>
+              Your browser cannot play the video.
+            </video>
+<div class="video-note">
+<h3>Motion test video</h3>
+<p>Short clip of the Pixie UGV moving in the test environment.</p>
+</div>
+</div>
+</div>
+</section>
+<nav aria-label="Other projects" class="next-projects">
+<div class="container">
+<p class="section-label">Other projects</p>
+<div class="next-links">
+<a class="next-link" href="dixlearning.html">Dixlearning</a>
+<a class="next-link" href="dungeon-debt.html">Dungeon Debt</a>
+<a class="next-link" href="../projeler.html">All projects</a>
+</div>
+</div>
+</nav>
+</article>
+</main>
+<footer class="site-footer">
+<div class="container footer-wrap">
+<p class="footer-note">© 2026 Esma Nisa Orta · Electrical and Electronics Engineering</p>
+<ul class="footer-nav">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../hakkimda.html">About</a></li>
+<li><a href="../projeler.html">Projects</a></li>
+<li><a href="../deneyim.html">Experience &amp; Education</a></li>
+<li><a href="../iletisim.html">Contact</a></li>
+<li><a href="https://www.linkedin.com/in/esma-nisa-orta/" rel="noopener" target="_blank">LinkedIn</a></li>
+</ul>
+</div>
+</footer>
+</body>
+</html>
